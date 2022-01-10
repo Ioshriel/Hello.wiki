@@ -1,0 +1,14 @@
+The project is about ideas .
+i wish to create a platform that can help users to write,read,upload fiels, to comment and execute there ideas .
+
+example: 
+
+bob have an idea to open a Bar .
+bob enter to the platform (web) and write down his idea -to open a  local bar.
+the platform will offer him :
+1.to make a pole a survey about all the question that he have. possible to publish it on social media.
+2.a "step by step" guid that the user is building by his/her own point of view (can be edited)
+3.to upload piqtures that illustrate his/her idea and to explain how they related.
+4.advices from professional website that can help .
+5.get attached with people that belive in his idea or to get funds from loacl/global funding apps/websites.
+6.
